@@ -105,6 +105,9 @@ static struct mnl_socket *__mnl_socket_open(int bus, int flags)
 {
 	struct mnl_socket *nl;
 
+	/* 
+	 * this fill nl pointer with n = 1
+	 */
 	nl = calloc(1, sizeof(struct mnl_socket));
 	if (nl == NULL)
 		return NULL;
